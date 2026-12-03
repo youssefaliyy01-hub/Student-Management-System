@@ -43,3 +43,6 @@ Youssef Ali
 ---
 
 This project was developed as a practical Python project to apply programming, GUI development, and database management concepts.
+## Application Screenshot
+
+![Student Management System](screenshots/dashboard.png)
